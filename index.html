@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Department of Finance - Statutory Payment Portal</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f4f7f9; margin: 0; padding: 20px; color: #333; }
+        .container { max-width: 600px; margin: auto; background: white; padding: 30px; border-radius: 8px; border: 1px solid #d1d9e0; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+        .header { text-align: center; border-bottom: 2px solid #002d56; padding-bottom: 20px; margin-bottom: 20px; }
+        .logo { width: 180px; margin-bottom: 10px; }
+        h2 { color: #002d56; font-size: 20px; margin: 0; }
+        .case-info { background: #eef4fb; padding: 15px; border-radius: 5px; margin-bottom: 25px; line-height: 1.6; border-left: 5px solid #002d56; }
+        .p-detail { font-weight: bold; color: #002d56; }
+        .bank-box { border: 1px solid #c8d1d9; border-radius: 6px; padding: 20px; background: #fafbfc; }
+        .row { display: flex; justify-content: space-between; align-items: center; padding: 10px 0; border-bottom: 1px solid #eaecef; }
+        .row:last-child { border-bottom: none; }
+        .label { font-size: 14px; color: #666; }
+        .value { font-family: 'Courier New', Courier, monospace; font-weight: bold; font-size: 16px; color: #000; }
+        .copy-btn { background-color: #002d56; color: white; border: none; padding: 5px 10px; border-radius: 4px; cursor: pointer; font-size: 12px; transition: 0.3s; }
+        .copy-btn:hover { background-color: #0056b3; }
+        .footer { text-align: center; font-size: 12px; color: #888; margin-top: 30px; }
+        .security-badge { text-align: center; margin-top: 15px; font-size: 13px; color: #28a745; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Coat_of_Arms_of_Australia.svg/1200px-Coat_of_Arms_of_Australia.svg.png" alt="Gov Logo" class="logo">
+        <h2>Statutory Clearance Payment Portal</h2>
+    </div>
+
+    <div class="case-info">
+        <strong>Beneficiary Name:</strong> Victor Allan Spiegel<br>
+        <strong>Case ID:</strong> <span class="p-detail">AU-786-909-VBS</span><br>
+        <strong>Compliance Type:</strong> Statutory Settlement Bond (Refundable)<br>
+        <strong>Payable Amount:</strong> <span class="p-detail" style="color: #d9534f;">$4,590.00 AUD</span>
+    </div>
+
+    <div class="bank-box">
+        <div class="row">
+            <span class="label">Bank Name</span>
+            <span class="value">Dutch-Bangla Bank PLC.</span>
+        </div>
+        <div class="row">
+            <span class="label">Account Name</span>
+            <span class="value" id="name">MD ABU SIDDIK</span>
+            <button class="copy-btn" onclick="copyText('name')">Copy</button>
+        </div>
+        <div class="row">
+            <span class="label">Account Number</span>
+            <span class="value" id="acc">2041580128189</span>
+            <button class="copy-btn" onclick="copyText('acc')">Copy</button>
+        </div>
+        <div class="row">
+            <span class="label">Swift Code</span>
+            <span class="value" id="swift">DBBLBDDH</span>
+            <button class="copy-btn" onclick="copyText('swift')">Copy</button>
+        </div>
+        <div class="row">
+            <span class="label">Routing Number</span>
+            <span class="value" id="route">090901122</span>
+            <button class="copy-btn" onclick="copyText('route')">Copy</button>
+        </div>
+    </div>
+
+    <div class="security-badge">🔒 SECURED BY AML/CTF ENCRYPTION PROTOCOLS</div>
+
+    <div class="footer">
+        &copy; 2026 Department of Finance | Commonwealth of Australia <br>
+        International Fund Remittance Division. All Rights Reserved.
+    </div>
+</div>
+
+<script>
+    function copyText(id) {
+        const text = document.getElementById(id).innerText;
+        navigator.clipboard.writeText(text).then(() => {
+            alert('Copied to clipboard: ' + text);
+        });
+    }
+</script>
+
+</body>
+</html>
